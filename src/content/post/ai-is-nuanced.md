@@ -80,7 +80,7 @@ I'm not suggesting we surrender all original thought and use AI for everything. 
 ##### Image, video, and audio generation
 This may be a hot take, but I don't think that the everyday person should have access to image or video generation. I don't see any real benefit from its availability. Outside of researchers using non-text-based GenAI for things like [synthetic medical imaging generation](https://www.sciencedirect.com/science/article/pii/S258975002500072X), I see essentially no real reason for someone to generate images, videos, or even audio. 
 
-I am a huge proponent of the arts and the human ingenuity, passion, work, and soul that goes into all forms of art, and thus am am very against AI "art", whether it be a poster, photo, video, novel, or song. Why are we so eager to automate and delegate away human creativity?
+I am a huge proponent of the arts and the human ingenuity, passion, work, and soul that goes into all forms of art, and thus am very against AI "art", whether it be a poster, photo, video, novel, or song. Why are we so eager to automate and delegate away human creativity?
 
 Some may think I'm hypocritical for thinking AI can be used for code generation, as they consider it art as well, which is a valid point. I understand seeing the elegance and craftmanship of code and considering it art, but to me, code is mostly a means to an end - a sequence of characters with the goal of running a calculation, propagating data across devices, or more generally executing a program. I think that code leans more closely to being a tool than to being art itself.
 
